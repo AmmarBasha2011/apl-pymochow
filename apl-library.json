@@ -1,0 +1,20 @@
+{
+  "name": "pymochow",
+  "package": "pymochow",
+  "version": "1.0.0",
+  "title": "مكتبة pymochow للغة APL",
+  "description": "مكتبة pymochow للغة APL. كلمات عربية للغة APL تلف حزمة pymochow.",
+  "entry": "pymochow_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pymochow"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pymochow"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pymochow"
+}
